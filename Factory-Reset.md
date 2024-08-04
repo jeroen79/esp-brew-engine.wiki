@@ -8,6 +8,6 @@
 - Connect via serial
 
 ```bash
-idf.py flash-erase
+idf.py erase-flash
 ```
 - Reflash -> https://github.com/jeroen79/esp-brew-engine/wiki/How-to-use-(binary-with-loader)
