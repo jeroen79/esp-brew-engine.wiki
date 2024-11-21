@@ -1,5 +1,6 @@
 Its recomended to flash with loader, that way you can always go into recovery mode and flash new firmwares over wifi.
 
+- [Connect Serial](https://github.com/jeroen79/esp-brew-engine/wiki/Connect-Serial)
 - Download the binary loader release (esp-brew-engine-loader-*.bin).
 - Flash esp-brew-engine-loader_*.bin to esp using your favorite flash tool.
     - Tasmota-PyFlasher-1.0
