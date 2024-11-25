@@ -15,4 +15,6 @@ When using the relay board the serial should be connected to the p5 header:
 
 When using other boards look in you board documentation, it will surly be provided.
 
+### Flashing
+
 When the flashing procedure start press both RESET (EN) and BOOT buttons, then release first the RESET (EN) button and then also the BOOT button. After the flashing software will recognize the hardware.
