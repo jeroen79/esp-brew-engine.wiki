@@ -6,6 +6,7 @@ Its recomended to flash with loader, that way you can always go into recovery mo
     - Tasmota-PyFlasher-1.0
     - https://espressif.github.io/esptool-js/ (address 0x0)
     - https://github.com/espressif/esptool/ (esptool write_flash 0x0 esp-brew-engine-loader_*.bin)
+    - Esp tool bundeled withesp-idf (python -m esptool write_flash 0x0 esp-brew-engine-loader_*.bin)
     - ...
 
 - Download latest release (esp-brew-engine-*.bin) to computer.
