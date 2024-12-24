@@ -1,4 +1,4 @@
-# Boost Mode
+# Description
 
 Boost mode was invented to make the PID a bit easier, since heating a big volume of water is a bit tricky using a classic PID.
 
